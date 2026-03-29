@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kỷ Yếu Lớp 12A11 - Mãi bên nhau bạn nhé</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0112ff 0%, #764ba2 100%);
+            color: #302d55;
+            line-height: 1.6;
+        }
+        header {
+            background: rgba(0, 0, 0, 0.7);
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+            position: relative;
+        }
+        header h1 {
+            font-size: 3.5rem;
+            margin-bottom: 10px;
+            text-shadow: 0 4px 10px rgba(0,0,0,0.5);
+        }
+        header p {
+            font-size: 1.4rem;
+        }
+        nav {
+            background: rgba(255,255,255,0.95);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            padding: 15px 0;
+        }
+        nav ul li {
+            margin: 0 20px;
+        }
+        nav ul li a {
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        nav ul li a:hover {
+            color: #667eea;
+        }
+        section {
+            padding: 80px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .about {
+            background: white;
+            text-align: center;
+        }
+        .memories {
+            background: #f8f9fa;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .gallery img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+        .members {
+            background: white;
+        }
+        .member-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 25px;
+        }
+        .member-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            text-align: center;
+            padding-bottom: 15px;
+        }
+        .member-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+        .member-card h3 {
+            margin: 15px 0 5px;
+            color: #667eea;
+        }
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+        .heart {
+            color: #ff4757;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>KỶ YẾU LỚP 12A11</h1>
+        <p>Nhớ mãi những năm tháng học trò - Khóa 2025-2026</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#home">Trang chủ</a></li>
+            <li><a href="#about">Về chúng tôi</a></li>
+            <li><a href="#memories">Kỷ niệm</a></li>
+            <li><a href="#members">Thành viên</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="about">
+        <h2>Chào mừng bạn đến với Kỷ Yếu Lớp</h2>
+        <p style="max-width: 800px; margin: 20px auto; font-size: 1.2rem;">
+            Những năm tháng cấp 3 là khoảng thời gian đẹp nhất trong đời học sinh. 
+            Cùng nhau ôn lại những kỷ niệm, tiếng cười, nước mắt và tình bạn son sắt của chúng ta.
+        </p>
+    </section>
+
+    <section id="memories" class="memories">
+        <h2 style="text-align: center; margin-bottom: 40px;">Những Kỷ Niệm Đẹp</h2>
+        <div class="gallery">
+            <!-- Thay link ảnh của bạn vào đây -->
+            <img src="c:\Users\Asus TUF Dash\Downloads\_DSC4056.jpg" alt="Trường">
+            <img src="c:\Users\Asus TUF Dash\Downloads\_DSC4058.jpg" alt="Trường">
+            <img src="c:\Users\Asus TUF Dash\Downloads\_DSC4094.jpg" alt="Bòn Bon">
+            <img src="c:\Users\Asus TUF Dash\Downloads\_DSC4716.jpg" alt="Hannie nè">
+            <img src="c:\Users\Asus TUF Dash\Downloads\_DSC5861.jpg" alt="Bestie">
+            <img src="c:\Users\Asus TUF Dash\Downloads\_DSC5866.jpg" alt="Bestie">
+        </div>
+    </section>
+
+    <section id="members" class="members">
+        <h2 style="text-align: center; margin-bottom: 40px;">Thành Viên Lớp 12A11</h2>
+        <div class="member-grid">
+            <div class="member-card"></div>
+                <img src="c:\Users\Asus TUF Dash\Downloads\_DSC5406.jpg" alt="Đây là...">
+                <h3>Phan Quỳnh Anh</h3>
+                <p>Bòn bon tada</p>
+            </div>
+            <div class="member-card">
+                <img src="c:\Users\Asus TUF Dash\Downloads\_DSC4151.jpg" alt="Đây là...">
+                <h3>Lê Uyên Phương Trang</h3>
+                <p>Hannie nè</p>
+        </div>
+    </section>
+    <footer>
+        <p>Made with <span class="heart">♥</span> <span class="blue">♥</span> bởi lớp Hannie và Bòn bon - 2026</p>
+        <p>Cảm ơn tất cả mọi người đã đồng hành cùng nhau trong suốt 3 năm!</p>
+    </footer>
+
+    <script>
+        // Hiệu ứng cuộn mượt mà khi click menu
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Hiệu ứng fade-in khi scroll
+        window.addEventListener('scroll', () => {
+            document.querySelectorAll('section').forEach(section => {
+                const sectionTop = section.getBoundingClientRect().top;
+                if (sectionTop < window.innerHeight * 0.8) {
+                    section.style.opacity = '1';
+                    section.style.transform = 'translateY(0)';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
